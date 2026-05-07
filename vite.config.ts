@@ -24,7 +24,6 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-   base: '/dar-alaqar/',
   resolve: {
     alias: {
       // Alias @ to the src directory
